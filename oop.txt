@@ -1,0 +1,30 @@
+#object orietation programming 
+1.classes and objects
+2.constructor
+3.instance variable
+4.instance method
+5.class variable
+6.class method
+
+(2)FOUR PILLARS OF OOP
+1.encapsulation
+2.abstraction
+3.inheritance 
+  single
+  mulitiple
+  multilevel
+  hierachical
+  hybrid
+4.polymorphism
+  method overriding
+  operator overloading
+
+(3)INTERMEDIATE OOP
+1.access modifiers
+  public
+  protected
+  private
+2.composition
+3.magic (dunder method)
+4.aggregation  
+
