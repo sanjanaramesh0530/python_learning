@@ -1,3 +1,5 @@
+from builtins import print
+
 #24,99,224,399....
 n=int(input("enter value:"))
 a=24
