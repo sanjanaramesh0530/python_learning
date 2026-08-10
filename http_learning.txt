@@ -1,9 +1,0 @@
-| HTTP Method | Meanings                       | Common Use                            |
-| ----------- | ------------------------------ | ------------------------------------- |
-| GET         | Retrieve data                  | Get a student's details               |
-| POST        | Create new data                | Add a new student                     |
-| PUT         | Replace/update existing data   | Completely update a student's details |
-| PATCH       | Partially update data          | Change only the student's email       |
-| DELETE      | Remove data                    | Delete a student                      |
-| HEAD        | Get response headers only      | Check whether a resource exists       |
-| OPTIONS     | Ask what methods are supported | Check API capabilit                   |
