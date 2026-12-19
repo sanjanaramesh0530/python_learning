@@ -1,0 +1,43 @@
+Hero,Real_Name,Universe,Team,First_Appearance,Power_Level,Age,Movies_Appeared,Is_Avenger
+Iron Man,Tony Stark,MCU,Avengers,2008,95,53,10,True
+Captain America,Steve Rogers,MCU,Avengers,2011,90,105,9,True
+Thor,Thor Odinson,MCU,Avengers,2011,98,1500,8,True
+Hulk,Bruce Banner,MCU,Avengers,2008,97,54,7,True
+Black Widow,Natasha Romanoff,MCU,Avengers,2010,75,39,8,True
+Hawkeye,Clint Barton,MCU,Avengers,2011,70,45,6,True
+Spider-Man,Peter Parker,MCU,Avengers,2016,88,18,6,True
+Doctor Strange,Stephen Strange,MCU,Avengers,2016,96,45,4,True
+Black Panther,T'Challa,MCU,Wakanda,2016,92,38,4,False
+Captain Marvel,Carol Danvers,MCU,Avengers,2019,99,60,3,True
+Ant-Man,Scott Lang,MCU,Avengers,2015,72,45,4,True
+Wasp,Hope van Dyne,MCU,Avengers,2018,78,35,3,True
+Scarlet Witch,Wanda Maximoff,MCU,Avengers,2015,100,29,5,True
+Vision,Vision,MCU,Avengers,2015,96,4,3,True
+Loki,Loki Laufeyson,MCU,Asgard,2011,94,1050,6,False
+Star-Lord,Peter Quill,MCU,Guardians,2014,80,38,5,False
+Gamora,Gamora,MCU,Guardians,2014,88,35,4,False
+Drax,Drax,MCU,Guardians,2014,82,50,4,False
+Rocket,Rocket Raccoon,MCU,Guardians,2014,85,15,5,False
+Groot,Groot,MCU,Guardians,2014,80,10,5,False
+Iron Man,Tony Stark,MCU,Avengers,2008,95,53,10,True
+ iron man ,Tony Stark,MCU,Avengers,2008,95,53,10,True
+SPIDER-MAN,Peter Parker,MCU,Avengers,2016,88,18,6,True
+thor,Thor Odinson,MCU,Avengers,2011,98,1500,8,True
+HULK,Bruce Banner,MCU,Avengers,2008,97,54,7,True
+Doctor Strange,Stephen Strange,MCU,Avengers,2016,96,45,4,True
+Deadpool,Wade Wilson,MCU,X-Force,2016,93,35,3,False
+Wolverine,Logan,MCU,X-Men,2000,96,190,4,False
+Professor X,Charles Xavier,MCU,X-Men,2000,85,85,3,False
+Magneto,Erik Lehnsherr,MCU,X-Men,2000,94,90,3,False
+,Unknown,MCU,Unknown,2020,50,30,1,False
+Nick Fury,Nick Fury,MCU,S.H.I.E.L.D,2008,65,70,11,False
+War Machine,James Rhodes,MCU,Avengers,2010,82,52,6,True
+Falcon,Sam Wilson,MCU,Avengers,2014,78,40,4,True
+Winter Soldier,Bucky Barnes,MCU,Avengers,2014,89,105,5,True
+Shang-Chi,Shang-Chi,MCU,Ten Rings,2021,91,25,2,False
+Moon Knight,Marc Spector,MCU,Midnight Sons,2022,88,35,1,False
+Ms. Marvel,Kamala Khan,MCU,Young Avengers,2022,75,16,1,False
+She-Hulk,Jennifer Walters,MCU,Avengers,2022,85,38,1,True
+Daredevil,Matt Murdock,MCU,Defenders,2015,80,38,2,False
+Eternals,Unknown,MCU,Eternals,2021,90,,1,False
+
