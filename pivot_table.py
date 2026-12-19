@@ -21,3 +21,15 @@ table = pd.pivot_table(
 )
 
 print(table)
+
+
+table2=pd.pivot_table(
+    df,
+    index="Character",
+    columns="Universe",
+    values="Salary",
+    aggfunc="sum",
+    margins=True,
+    fill_value=0
+)
+print(table2)
