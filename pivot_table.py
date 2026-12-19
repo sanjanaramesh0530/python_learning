@@ -5,8 +5,8 @@ data = {
     "Movie": ["Avengers", "Avengers", "Avengers",
               "Endgame", "Endgame", "Endgame"],
     "Salary": [100, 80, 70, 150, 120, 90],
-    "Universe": ["Earth", "Asgard", "Earth",
-                 "Earth", "Asgard", "Earth"]
+    "Universe": ["Earth616", "Asgard", "Earth616",
+                 "Earth616", "Asgard", "Earth616"]
 }
 
 df = pd.DataFrame(data)
