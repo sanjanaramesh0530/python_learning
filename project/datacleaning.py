@@ -27,4 +27,3 @@ print(df3.head())
 print(df4.head())
 print(df5.dtypes)
 print(df6.head())
-    
