@@ -9,5 +9,19 @@ data = {
 }
 
 df = pd.DataFrame(data)
-
+df1=pd.DataFrame(data,index=[student for student in ['Student1','Student2','Student3','Student4','Student5']])
 print(df)
+print(df1)
+#add a new column to the DataFrame
+df['Grade'] = ['A', 'A+', 'B', 'A+', 'B+']
+print(df)
+#add a new column to the DataFrame using a dictionary
+new_column = {
+    'Student1': 'Excellent',
+    'Student2': 'Outstanding',
+    'Student3': 'Good',
+    'Student4': 'Excellent',
+    'Student5': 'Very Good'
+}
+df1['Performance'] = pd.Series(new_column)
+print(df1)
