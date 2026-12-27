@@ -14,4 +14,8 @@ linestyles =dict(marker='o',
                 linewidth=2)
 plt.plot(x, y1, color='green', **linestyles)
 plt.plot(x,y2,**linestyles)
+plt.title("Line Plot")
+plt.xlabel("X-axis,font size=14,color='red',fontweight='bold'")
+plt.ylabel("Y-axis,font size=14,color='red',fontweight='bold'")    
+plt.tick_params(axis='both', which='major', labelsize=14, labelcolor='red', width=2, length=10, direction='inout', color='blue')
 plt.show()
