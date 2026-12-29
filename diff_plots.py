@@ -22,7 +22,6 @@ plt.pie(x, labels=y, autopct='%1.1f%%',
         colors=['red', 'green', 'blue', 'orange'])
 
 plt.title("Pie Chart")
-plt.show()
 
 #scatter plot
 x = np.random.rand(50)
@@ -36,4 +35,14 @@ plt.title("Scatter Plot")
 plt.xlabel("X values")
 plt.ylabel("Y values")
 plt.legend()
+
+
+#histograms
+scores = np.random.normal(70, 1, 100)
+scores = np.clip(scores, 0, 100)  # Ensure scores are between 0 and 100
+plt.figure()
+plt.hist(scores, bins=20, color='green', edgecolor='black')
+plt.title("Histogram")
+plt.xlabel("Scores")
+plt.ylabel("Frequency")
 plt.show()
